@@ -5,3 +5,5 @@
 ## Table of Content
 
 [[Introduction|Introduction]]
+
+[[Git Basics|Git Basics]]
