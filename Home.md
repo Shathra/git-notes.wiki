@@ -7,3 +7,5 @@
 [[Introduction|Introduction]]
 
 [[Git Basics|Git Basics]]
+
+[[Commit History|Commit History]]
