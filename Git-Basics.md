@@ -55,3 +55,25 @@ doc/**/*.pdf
 ```
 
 GitHub maintains a fairly comprehensive list of good .gitignore file examples for dozens of projects and languages at https://github.com/github/gitignore if you want a starting point for your project.
+
+### git diff
+
+`git diff` for comparing working directory with staging area (last commit if file is not added to staged area before)
+
+`git diff --cached` or `git diff --staged` for comparing stage area with the last commit
+
+`git diff [--staged|--cached] [<filepath>]`
+
+----
+
+`git commit [-a] [-m <commit_message>]`
+
+`git commit` opens core.editor to edit your commit message before committing files.
+
+`git commit -a` adds modified files (tracked files) to stage area and then commits.
+
+`git rm <path>` removes the file from working directory and index (so it is no longer tracked)
+
+`git rm --cached <path>` removes the file from index only (it stays on working directory)
+
+`git mv <source> <destination>` to rename or move a file
