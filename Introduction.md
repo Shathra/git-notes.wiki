@@ -33,7 +33,9 @@ Git configuration is stored in three different places: One for system level, one
 
 --global tag makes config to be used in all system.
 
-_TODO: core.editor config? What does it do._
+core.editor config sets default editor used when some extra information is needed running git commands (such as `git commit` without -m)
+
+`git config --global core.editor "subl -n -w"` sets current editor as sublime text.
 
 `git config --list` for listing every config variable.
 
