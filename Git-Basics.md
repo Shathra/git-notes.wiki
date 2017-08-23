@@ -77,3 +77,41 @@ GitHub maintains a fairly comprehensive list of good .gitignore file examples fo
 `git rm --cached <path>` removes the file from index only (it stays on working directory)
 
 `git mv <source> <destination>` to rename or move a file
+
+### Undoing things
+
+`git commit --amend` is for making a edit to last commit (You commit and forgot to add a file)
+
+`git reset <path>` is for unstaging a file without changing its content.
+
+`git checkout -- <path>` for undoing changes on the file.
+
+### Remotes
+
+`git remote [-v]` Lists remotes (-v also shows url of the remotes).
+
+`git remote add <shortname> <url>`
+
+`git remote show <remote>` Inspect a remote. This also shows added or deleted remote branches.
+
+Local branches may be synced with remote branches (i.e. remote branches to be used when `git pull` and `git push` commands run). All these relations can be seen with `git remote show <remote>`
+
+`git remote rename <old_remote_name> <new_remote_name>` renames remote name. Remote tracking branches also renamed.
+
+`git remote (rm | remove) <remote>` Removes a remote.
+
+### Tags
+
+`git tag` to list.
+
+`git tag -l "v2.0.*` list all version tags starting with "v2.0."
+
+There are two types of tag: lightweight and annonated. Lightweight is simple `git tag <name>` maps latest snapshot with this name, no other information is stored. Annonated tag also hold message, tag date and tagger information. `git tag -a <name> -m <message>`
+
+`git tag <tag> <commit>` to tag a previous commit. `<commit>` hashsum of the commit or a part of it (First 4 characters at least?).
+
+`git push --tags` _This will transfer all of your tags to the remote server that are not already there._ (TODO: to all remote servers?)
+
+`git push origin [tagname]` shares tag with a remote.
+
+`git checkout -b version2 v2.0.0` creates a new branch at a specific tag with.
