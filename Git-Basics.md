@@ -124,4 +124,8 @@ After that `git ci` and `git commit` are the same.
 
 Examples:
 
-$ git config --global alias.last 'log -1 HEAD'
+`git config --global alias.last 'log -1 HEAD'`
+
+`git config --global alias.visual '!gitk'` (to run external software)
+
+Note: Surround with `"` in windows not with `'`
