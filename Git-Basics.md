@@ -115,3 +115,13 @@ There are two types of tag: lightweight and annonated. Lightweight is simple `gi
 `git push origin [tagname]` shares tag with a remote.
 
 `git checkout -b version2 v2.0.0` creates a new branch at a specific tag with.
+
+### Git Alias
+
+`git config --global alias.ci commit`
+
+After that `git ci` and `git commit` are the same.
+
+Examples:
+
+$ git config --global alias.last 'log -1 HEAD'
