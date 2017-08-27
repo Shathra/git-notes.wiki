@@ -11,3 +11,7 @@
 [[Commit History|Commit History]]
 
 [[Branching|Branching]]
+
+----
+
+[[Cool Things|Cool Things]]
