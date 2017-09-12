@@ -90,3 +90,7 @@ We want to make topic forked from branch master; for example, because the functi
 We can get this using the following command:
 
 `git rebase --onto master next topic`
+
+The only rule of rebasing is :
+
+> Do not rebase commits that exist outside your repository.
