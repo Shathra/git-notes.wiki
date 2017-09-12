@@ -48,3 +48,14 @@ Related to tracking branch and upstream branch definitions:
 
 When we do `git checkout <branch>`, if local branch named <branch> does not exist and <branch> exists in only one remote, git creates tracking branch automatically.
 
+`git branch -vv`
+
+> This will list out your local branches with more information including what each branch is tracking and if your local branch is ahead, behind or both.
+
+Of course this command shows information according to last communication with remote server. 
+
+`git fetch --all` Fetches all remotes so remote tracking branches are synced with remotes.
+
+`git push [remote] --delete [branch]` deletes branch on remote.
+
+git pull = git fetch + git merge
