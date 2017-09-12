@@ -59,3 +59,34 @@ Of course this command shows information according to last communication with re
 `git push [remote] --delete [branch]` deletes branch on remote.
 
 git pull = git fetch + git merge
+
+### Rebasing
+
+Instead of merging one branch to another, we can reapply changes in one branch to another branch to create a linear history log. To create a linear and clean history is the purpose of rebasing. End products of merging and rebasing are the same.
+
+    $ git checkout experiment
+    $ git rebase master
+    First, rewinding head to replay your work on top of it...
+    Applying: added staged command`
+
+(Changes base of experiment branch so that master becomes its base (parent commit) and divergent changes in experiment reapplied on working directory at master's position and experiment branch now points to this snapshot.)
+
+We can do more extreme rebases. Such an example is [here](https://git-scm.com/book/en/v2/Git-Branching-Rebasing#rbdiag_e)
+
+First let’s assume your topic is based on branch next. For example, a feature developed in topic depends on some functionality which is found in next.
+
+    o---o---o---o---o  master
+         \
+          o---o---o---o---o  next
+                           \
+                            o---o---o  topic
+We want to make topic forked from branch master; for example, because the functionality on which topic depends was merged into the more stable master branch. We want our tree to look like this:
+
+    o---o---o---o---o  master
+        |            \
+        |             o'--o'--o'  topic
+         \
+          o---o---o---o---o  next
+We can get this using the following command:
+
+`git rebase --onto master next topic`
