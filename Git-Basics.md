@@ -104,6 +104,9 @@ Local branches may be synced with remote branches (i.e. remote branches to be us
 
 `git tag` to list.
 
+Note that the command above lists all tags in the repository. To list tags related to a branch, use :
+`git tag --merged <branch>`
+
 `git tag -l "v2.0.*` list all version tags starting with "v2.0."
 
 There are two types of tag: lightweight and annonated. Lightweight is simple `git tag <name>` maps latest snapshot with this name, no other information is stored. Annonated tag also hold message, tag date and tagger information. `git tag -a <name> -m <message>`
