@@ -14,4 +14,8 @@
 
 ----
 
+## TODO
+
+ - `git pull --rebase`
+
 [[Cool Things|Cool Things]]
