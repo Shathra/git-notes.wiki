@@ -18,4 +18,6 @@
 
  - `git pull --rebase`
 
+ - `git stash` , `git stash apply` , `git stash list`
+
 [[Cool Things|Cool Things]]
