@@ -14,3 +14,13 @@ for FILE in `git diff-index -p -M --name-status HEAD -- | cut -c3-` ; do
 done
 exit
 ```
+Above code not working for some reason
+
+```
+#!/bin/sh
+
+. git-sh-setup  # for die 
+git-diff-index -p -M --cached HEAD -- | grep '^+' |
+egrep 'TODO|FIXME|PDA' && die Blocking commit because string TODO/FIXME/PDA detected in patch
+:
+```
