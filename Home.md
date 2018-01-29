@@ -20,4 +20,6 @@
 
  - `git stash` , `git stash apply` , `git stash list`
 
+ - `git stash --include-untracked` or `git stash -u` to include untracked files.
+
 [[Cool Things|Cool Things]]
