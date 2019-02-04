@@ -11,6 +11,7 @@ But the full one I have been using is in "How to display the tag name and branch
 
 `git tree`
 
+![git](https://user-images.githubusercontent.com/3505540/52197372-5f30e980-2870-11e9-8523-16a4c50b38d4.png)
 
 
 Source: https://stackoverflow.com/questions/2421011/output-of-git-branch-in-tree-like-fashion
