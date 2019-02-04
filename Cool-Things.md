@@ -1,5 +1,22 @@
 `git log --oneline --decorate --graph --all`
 
+----
+
+Git log in a tree like output:
+
+`git log --graph --pretty=oneline --abbrev-commit`
+But the full one I have been using is in "How to display the tag name and branch name using git log --graph" (2011):
+
+`git config --global alias.tree "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset%n' --abbrev-commit --date=relative --branches"`
+
+`git tree`
+
+
+
+Source: https://stackoverflow.com/questions/2421011/output-of-git-branch-in-tree-like-fashion
+
+----
+
 pre-commit hook to block committing a file that contains "TODO" literal.
 
 ```
